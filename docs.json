@@ -1,13 +1,16 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "PinPoint Documentation",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#f97316",
+    "light": "#ea6b0c",
+    "dark": "#fff7ed"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "https://cdn.eastallss.com/eastallss/brand/PinPoint Fav.png",
+    "dark": "https://cdn.eastallss.com/eastallss/brand/PinPoint Fav.png"
+  },
   "navigation": {
     "pages": [
       {
@@ -21,21 +24,40 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "PinPoint Login",
+          "icon": "thumb-tack",
+          "color": {
+            "light": "#f97316",
+            "dark": "#f97316"
+          },
+          "href": "https://pinpoint.eastallss.com"
         }
       ]
-    }
+    },
+    "groups": [
+      {
+        "group": "Getting Started",
+        "icon": "clock",
+        "expanded": true,
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "group": "Setting up an account",
+        "icon": "address-book",
+        "hidden": true,
+        "pages": [
+          "custom-branding",
+          "org-setup"
+        ]
+      }
+    ]
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "https://cdn.eastallss.com/eastallss/brand/PinPoint%20Banner.png",
+    "dark": "https://cdn.eastallss.com/eastallss/brand/PinPoint%20Banner.png",
+    "href": "https://docs.pinpoint.eastallss.com"
   },
   "navbar": {
     "links": [
@@ -67,6 +89,13 @@
       "x": "https://x.com/mintlify",
       "github": "https://github.com/mintlify",
       "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  },
+  "background": {
+    "decoration": "gradient",
+    "color": {
+      "light": "#f9fafb",
+      "dark": "#111827"
     }
   }
 }
